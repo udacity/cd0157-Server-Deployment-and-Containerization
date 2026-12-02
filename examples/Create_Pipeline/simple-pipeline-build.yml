@@ -5,7 +5,7 @@ Parameters:
     Default: buildspec.yml.zip
   CodeBuildDockerImage:
     Type: String
-    Default: aws/codebuild/standard:4.0
+    Default: aws/codebuild/standard:7.0
     Description: AWS CodeBuild Docker optimized image
     MinLength: 3
     MaxLength: 100

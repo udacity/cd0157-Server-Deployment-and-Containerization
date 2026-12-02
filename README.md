@@ -20,21 +20,21 @@ The app relies on a secret set as the environment variable `JWT_SECRET` to produ
 * Git: <a href="https://git-scm.com/downloads" target="_blank">Download and install Git</a> for your system. 
 * Code editor: You can <a href="https://code.visualstudio.com/download" target="_blank">download and install VS code</a> here.
 * AWS Account
-* Python version between 3.7 and 3.9. Check the current version using:
+* Python version between 3.9 and 3.13. Check the current version using:
 ```bash
 #  Mac/Linux/Windows 
 python --version
 ```
 You can download a specific release version from <a href="https://www.python.org/downloads/" target="_blank">here</a>.
 
-* Python package manager - PIP 19.x or higher. PIP is already installed in Python 3 >=3.4 downloaded from python.org . However, you can upgrade to a specific version, say 20.2.3, using the command:
+* Python package manager - PIP 19.x or higher. PIP is already installed in Python 3 >=3.4 downloaded from python.org . However, you can upgrade it using the command:
 ```bash
 #  Mac/Linux/Windows Check the current version
 pip --version
 # Mac/Linux
-pip install --upgrade pip==20.2.3
+pip install --upgrade pip
 # Windows
-python -m pip install --upgrade pip==20.2.3
+python -m pip install --upgrade pip
 ```
 * Terminal
    * Mac/Linux users can use the default terminal.
@@ -45,7 +45,7 @@ python -m pip install --upgrade pip==20.2.3
   aws configure set region us-east-2  
   ```
   Ensure to create all your resources in a single region. 
-  * EKSCTL installed in your system. Follow the instructions [available here](https://docs.aws.amazon.com/eks/latest/userguide/eksctl.html#installing-eksctl) or <a href="https://eksctl.io/introduction/#installation" target="_blank">here</a> to download and install `eksctl` utility. 
+  * EKSCTL installed in your system. Follow the instructions [available here](https://docs.aws.amazon.com/eks/latest/userguide/eksctl.html#installing-eksctl) or <a href="https://eksctl.io/installation/" target="_blank">here</a> to download and install `eksctl` utility. 
   * The KUBECTL installed in your system. Installation instructions for kubectl can be found <a href="https://kubernetes.io/docs/tasks/tools/install-kubectl/" target="_blank">here</a>. 
 
 
